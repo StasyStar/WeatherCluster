@@ -1,0 +1,36 @@
+slice_name: "\u0413\u0440\u0430\u0444\u0438\u043A \u0440\u0430\u0441\u043F\u0440\u0435\
+  \u0434\u0435\u043B\u0435\u043D\u0438\u044F \u0442\u0435\u043C\u043F\u0435\u0440\u0430\
+  \u0442\u0443\u0440"
+description: null
+certified_by: null
+certification_details: null
+viz_type: histogram_v2
+params:
+  datasource: 1__table
+  viz_type: histogram_v2
+  column: temp
+  groupby:
+  - city
+  adhoc_filters:
+  - clause: WHERE
+    subject: date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 10000
+  bins: 10
+  normalize: true
+  x_axis_title_margin: 15
+  y_axis_title_margin: 15
+  y_axis_title_position: Left
+  color_scheme: supersetColors
+  show_legend: true
+  extra_form_data: {}
+  dashboards: []
+query_context: '{"datasource":{"id":1,"type":"table"},"force":false,"queries":[{"filters":[{"col":"date","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["city","temp"],"annotation_layers":[],"row_limit":10000,"series_limit":0,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[{"operation":"histogram","options":{"column":"temp","groupby":["city"],"bins":10,"normalize":true}}]}],"form_data":{"datasource":"1__table","viz_type":"histogram_v2","column":"temp","groupby":["city"],"adhoc_filters":[{"clause":"WHERE","subject":"date","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"row_limit":10000,"bins":10,"normalize":true,"x_axis_title_margin":15,"y_axis_title_margin":15,"y_axis_title_position":"Left","color_scheme":"supersetColors","show_legend":true,"extra_form_data":{},"dashboards":[],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: cd078e07-0730-4e27-93c5-a577a8ccc042
+version: 1.0.0
+dataset_uuid: f89f1dfa-da42-4f6d-9898-765307322da8
