@@ -56,7 +56,7 @@ docker-compose down
 ### 2. Jupyter Notebook
 - URL: http://localhost:8888
 - Токен доступа (если установлен): supersecret
-- Запуск блокнота weather.ipynb для сохранения данных о погоде по крупнейшим городам за последние 30 дней
+- Запуск блокнота _weather.ipynb_ для сохранения данных о погоде по крупнейшим городам за последние 30 дней
 
 ### 3. Superset
 - URL: http://localhost:8088
@@ -66,4 +66,4 @@ docker-compose down
 
 ### 4. Jupyter Notebook / Hadoop
 - URL: http://localhost:8088
-- Запуск блокнота dashboard.ipynb для сохранения визуализаций из Superset в HDFS и выгрузки на локальный компьютер
+- Запуск блокнота _dashboard.ipynb_ для сохранения визуализаций из Superset в HDFS и выгрузки на локальный компьютер
